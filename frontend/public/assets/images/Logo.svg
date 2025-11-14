@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1280 1024" style="enable-background:new 0 0 1280 1024;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#638A57;stroke:#638A57;stroke-width:0.5;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#638A57;stroke-width:35;stroke-linecap:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#638A57;stroke-width:35;stroke-miterlimit:10;}
+	.st3{fill:#5A7D50;}
+	.st4{fill:#F6F6F6;}
+	.st5{fill:none;stroke:#185D2F;stroke-width:8;stroke-miterlimit:10;}
+	.st6{fill:#638A57;stroke:#638A57;stroke-miterlimit:10;}
+	.st7{font-family:'AkayaTelivigala-Regular';}
+	.st8{font-size:200px;}
+</style>
+<g>
+	<g>
+		<path class="st0" d="M688.35,213.04c0,0-19.48-195.04,178.48-190.94C866.83,22.1,894.87,201.93,688.35,213.04z"/>
+		<g>
+			<path class="st1" d="M971.78,344.18l-0.45-12.97c-3.39-50.83-125.39-106.75-203.33-79.64s-159.28,0-159.28,0
+				S454.53,214.29,402,370.18c-52.53,155.89,96.58,347.36,96.58,347.36s62.69,91.5,135.55,62.69
+				c72.86-28.81,94.89-15.25,123.69-1.69c28.81,13.56,115.22-5.08,155.89-81.33c40.67-76.25,88.11-169.44,77.94-286.36
+				c-18.45-5.99-40.04-11.12-64.39-13.56c-6.53-0.65-12.86-1.07-18.97-1.3"/>
+			<circle class="st2" cx="700.54" cy="496.62" r="130.87"/>
+			<line class="st1" x1="569.67" y1="496.62" x2="527.92" y2="496.62"/>
+			<line class="st1" x1="595.26" y1="418.89" x2="552.81" y2="392.2"/>
+			<line class="st1" x1="655.65" y1="373.65" x2="637.53" y2="327.81"/>
+			<line class="st1" x1="737.27" y1="371.01" x2="754.45" y2="332.03"/>
+			<line class="st1" x1="805.82" y1="418.89" x2="842.56" y2="392.2"/>
+			<line class="st1" x1="831.41" y1="496.62" x2="868.11" y2="496.62"/>
+			<line class="st1" x1="805.82" y1="574.35" x2="842.56" y2="600.62"/>
+			<line class="st1" x1="742.45" y1="620.32" x2="757.08" y2="658.47"/>
+			<line class="st1" x1="655.65" y1="619.43" x2="634.62" y2="654.94"/>
+			<line class="st1" x1="595.26" y1="574.35" x2="558.33" y2="597.2"/>
+		</g>
+		<path class="st3" d="M594.05,110.09c0,0-2.28,70.61,76.99,98.85C671.04,208.94,672.41,132.41,594.05,110.09z"/>
+		<path class="st4" d="M832.68,54.51c0,0-95.93,15.86-114.25,124.14C718.43,178.66,822.13,160.06,832.68,54.51z"/>
+		<path class="st5" d="M688.35,213.04"/>
+	</g>
+	<text transform="matrix(1 0 0 1 284.0302 976.7051)" class="st6 st7 st8">Core Store</text>
+</g>
+</svg>
